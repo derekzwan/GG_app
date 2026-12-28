@@ -12,7 +12,8 @@
 
 ![Версия](https://img.shields.io/github/v/release/derekzwan/GG_app?label=версия&color=d4a017)
 ![Android](https://img.shields.io/badge/Android-8.1+-3DDC84?logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-15+_скоро-000000?logo=apple&logoColor=white)
+![iPhone](https://img.shields.io/badge/iPhone-PWA_с_уведомлениями-000000?logo=apple&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-приложение-000000?logo=apple&logoColor=white)
 ![E2E](https://img.shields.io/badge/🔒_сквозное_шифрование-включено-2ea44f)
 ![Без номера](https://img.shields.io/badge/📵_номер_телефона-не_нужен-8250df)
 ![Языки](https://img.shields.io/badge/🌍_языков-14-8250df)
@@ -94,9 +95,21 @@
 2. Открой файл и разреши установку из этого источника, если телефон спросит.
 3. Нажми **«Установить»** — готово! 🎉
 
-### 🍏 iPhone
+### 🍏 iPhone — работает уже сейчас
 
-Скоро в App Store. Следи за новостями на [goldgram.pro](https://goldgram.pro). ⏳
+**Как приложение с экрана «Домой» (самый простой способ):**
+1. Открой **[goldgram.pro](https://goldgram.pro)** в **Safari**.
+2. Нажми **«Поделиться»** ⬆️ → **«На экран „Домой“»**.
+3. Запусти GoldGram с иконки и разреши уведомления — пуши приходят как у обычного приложения 🔔 (iOS 16.4 и новее).
+
+**Полное приложение через SideStore:** добавь источник
+`https://github.com/derekzwan/GG_app/releases/latest/download/source.json` — GoldGram будет ставиться и обновляться оттуда. 📲
+
+В App Store — скоро. ⏳
+
+### 💻 Mac
+
+Нативное приложение: значок в строке меню, уведомления, окно закрывается без выхода. Ставится с **[goldgram.pro](https://goldgram.pro)** кнопкой **«Установить на Mac»** — дальше всё само. ✨
 
 > ⚠️ Скачивай GoldGram **только отсюда или с [goldgram.pro](https://goldgram.pro)**.
 > Сборки с других сайтов могут быть изменены и красть переписку и пароли.
@@ -131,7 +144,7 @@
 Нет. Данные не продаются, не передаются рекламным сетям и не используются для рекламы. Подробно — в [Политике конфиденциальности](https://goldgram.pro/legal/privacy).
 
 **Есть ли GoldGram на iPhone?**
-Скоро в App Store. Сейчас GoldGram доступен на Android и в браузере на [goldgram.pro](https://goldgram.pro).
+Да. Открой [goldgram.pro](https://goldgram.pro) в Safari → «Поделиться» → «На экран „Домой“» — GoldGram запускается с иконки как приложение и присылает уведомления (iOS 16.4+). Полное приложение ставится через SideStore, в App Store — скоро.
 
 **Где безопасно скачать GoldGram?**
 Только в [релизах этого репозитория](../../releases) и на [goldgram.pro](https://goldgram.pro). Каждое обновление проверяется по подписи и контрольной сумме.
@@ -143,7 +156,8 @@
 | Платформа | Версия |
 |---|---|
 | 🤖 Android | 8.1 и новее |
-| 🍏 iOS | 15 и новее (скоро) |
+| 🍏 iPhone | iOS 16.4 и новее — с экрана «Домой» с уведомлениями; SideStore — iOS 17+ |
+| 💻 Mac | macOS, приложение с [goldgram.pro](https://goldgram.pro) |
 | 🌐 Браузер | любой современный, на [goldgram.pro](https://goldgram.pro) |
 
 ---
@@ -254,9 +268,21 @@ How protection works and when data may be disclosed under the law is explained o
 2. Open the file and allow installs from this source if your phone asks.
 3. Tap **Install** — done! 🎉
 
-### 🍏 iPhone
+### 🍏 iPhone — works today
 
-Coming soon to the App Store. Stay tuned at [goldgram.pro](https://goldgram.pro). ⏳
+**As an app from your Home Screen (the easiest way):**
+1. Open **[goldgram.pro](https://goldgram.pro)** in **Safari**.
+2. Tap **Share** ⬆️ → **Add to Home Screen**.
+3. Launch GoldGram from the icon and allow notifications — pushes arrive just like in a regular app 🔔 (iOS 16.4 or later).
+
+**The full app via SideStore:** add the source
+`https://github.com/derekzwan/GG_app/releases/latest/download/source.json` — GoldGram installs and updates from there. 📲
+
+App Store — coming soon. ⏳
+
+### 💻 Mac
+
+A native app: menu-bar icon, notifications, closing the window doesn't quit it. Install it from **[goldgram.pro](https://goldgram.pro)** with the **Install on Mac** button — the rest is automatic. ✨
 
 > ⚠️ Download GoldGram **only here or from [goldgram.pro](https://goldgram.pro)**.
 > Builds from other sites may be tampered with to steal messages and passwords.
@@ -291,7 +317,7 @@ End-to-end encryption is on in private chats from the start, not just in "secret
 No. Data is never sold, never shared with ad networks and never used for advertising. Details are in the [Privacy Policy](https://goldgram.pro/legal/privacy).
 
 **Is GoldGram available on iPhone?**
-Coming soon to the App Store. Right now GoldGram is available on Android and in the browser at [goldgram.pro](https://goldgram.pro).
+Yes. Open [goldgram.pro](https://goldgram.pro) in Safari → Share → Add to Home Screen — GoldGram launches from its icon like an app and sends notifications (iOS 16.4+). The full app installs via SideStore; the App Store version is coming soon.
 
 **Where can I safely download GoldGram?**
 Only from [this repository's releases](../../releases) and [goldgram.pro](https://goldgram.pro). Every update is verified by signature and checksum.
@@ -303,7 +329,8 @@ Only from [this repository's releases](../../releases) and [goldgram.pro](https:
 | Platform | Version |
 |---|---|
 | 🤖 Android | 8.1 or later |
-| 🍏 iOS | 15 or later (coming soon) |
+| 🍏 iPhone | iOS 16.4 or later — from the Home Screen with notifications; SideStore — iOS 17+ |
+| 💻 Mac | macOS, app from [goldgram.pro](https://goldgram.pro) |
 | 🌐 Browser | any modern browser at [goldgram.pro](https://goldgram.pro) |
 
 ---
